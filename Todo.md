@@ -37,7 +37,9 @@ Right now, `CalibrateTBABM` has the ability to accept a single flag, `-s`, which
 
 However, it may well be the case that as we work to calibrate the model, we discover that different combinations of targets, or even different calibration algorithms entirely, work better or worse. But, it's pretty burdensome to run another 100,000 trajectories every time you make a little tweak in the methodology! This is highlighted by the fact that only takes perhaps 0.2 seconds to compute a likelihood for a single trajectory.
 
-A way to circumvent this limitation is to create an archive of the `100,000 x 30` files. (Remember, the 30 comes from the fact that there are around 30 .csv files created for every trajectory/run). If you were in the results directory, you could try to do this:
+A way to circumvent this limitation is to create an archive of the `100,000 x 30` files. Then, if we want to recalibrate, we uncompress the archive and feed the files into CalibrateTBABM through a pipe. (Remember, the 30 comes from the fact that there are around 30 .csv files created for every trajectory/run). 
+
+How do you create such an archive? If you were in the results directory, you could try to do this:
 
 ```bash
 tar -c * > archive.tar
