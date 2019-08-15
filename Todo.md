@@ -78,9 +78,11 @@ echo f{2..5} | xargs tar -rf archive.tar
 tar -tvf archive.tar
 ```
 
+### The task
+
 First, conduct a preliminary search to determine if someone has already implemented what we need.
 
-Then, if no suitable soluation is preexisting, author a Bash script that takes a list of files on `stdin`, one per line, and adds them to a tarball. An error should be thrown, and the task abandoned, if a duplicate file or directory is detected on `stdin`. The list of files from `stdin` should be echoed to `stdout`, unless an error occurs, in which case only the files successfully added to the archive should be printed to `stdout`.
+Then, if no suitable solution is preexisting, author a Bash script that takes a list of files on `stdin`, one per line, and adds them to a tarball. An error should be thrown, and the task abandoned, if a duplicate file or directory is detected on `stdin`. The list of files from `stdin` should be echoed to `stdout`, unless an error occurs, in which case only the files successfully added to the archive should be printed to `stdout`.
 
 The following flags should be supported:
 
