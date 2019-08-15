@@ -72,7 +72,7 @@ tar -tvf archive.tar # list contents, should be empty
 tar -f archive.tar f1 # Adds f1 to archive
 
 # Adds each directory sequentially to archive
-echo f{2..5} | xargs tar -f archive.tar
+echo f{2..5} | xargs tar -rf archive.tar
 
 # list contents, should have everything now
 tar -tvf archive.tar
