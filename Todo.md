@@ -56,7 +56,7 @@ Instead, `tar` thankfully has an `-r` flag which allows addition of a file to an
 Example (note that this code will NOT run as expected in `fish`):
 
 ```bash
-mkdir f{1...5} # f1/, f2/, ...
+mkdir f{1..5} # f1/, f2/, ...
 
 # 50 1MB files full of junk, named "1"..."50"
 parallel 'head -c1000000 < /dev/random > {}' ::: {1..50}
