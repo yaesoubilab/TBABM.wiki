@@ -85,4 +85,4 @@ The following flags should be supported:
 - `-g` Gunzip everything at the end.
 - `-f` (Required) The name of the archive to be produced
 
-Developing familiarity with `tar` will be crucial for this task.
+Developing familiarity with `tar`, exit status, `xargs`, maybe `parallel`, and Bash argument processing will be crucial for this task.
