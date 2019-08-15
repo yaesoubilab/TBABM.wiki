@@ -16,7 +16,7 @@ Right now, `CalibrateTBABM` has the ability to accept a single flag, `-s`, which
 	- `-a / --add`: Return the sum of all the numbers
 	- `-l / --logprint`: Return the result as a natural logarithm
 	- `-h / --help`: Briefly print the usage of the program to `stderr` and exit.
-	- **Errors**: any errors in argument processing result in an error message, and termination of the program
+	- **Errors**: any errors in argument processing result in an error message, and termination of the program. One error would be for a user to specify the multiply and add flag at the same time, or neither.
   
 	  Verify that your program works as expected, and create a brief Wiki page on the TBABM repository where you paste the code in and describe what it does.
   
