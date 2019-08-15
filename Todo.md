@@ -49,7 +49,7 @@ Normally, this command would produce an unzipped archive, called a "tarball," wh
 
 However, parameter expansion (`*`) works poorly when you have 100,000 directories. This is because Bash expands `*` to a list of all the files in the working directory – and you promptly blow through the OS-level limit on the length of any process's `argv` array!
 
-Assume there was some way around this. Even so, the above command is still inappropriate for our use – since we can't ever have this man files exist, we can't simply wait until they've all accumulated and then archive the whole thing at once.
+Assume there was some way around this. Even so, the above command is still inappropriate for our use – since we can't ever have this many files exist, we can't simply wait until they've all accumulated and then archive the whole thing at once.
 
 Instead, `tar` thankfully has an `-r` flag which allows addition of a file to an archive – _after an archive has already been created and populated_.  So, we can simply add result directories to an archive as they become available, and then, if we want, delete the original directory.
 
