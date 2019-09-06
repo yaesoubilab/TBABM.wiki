@@ -28,7 +28,9 @@ Use parallel to split a runsheet into files no longer than `N_LINES` lines
 
 ```bash
 # Create the files
-parallel -N35000 --pipe --results runsheets_{#}.json cat < rs_100k.json > /dev/null
+N_LINES=35000
+parallel -N $N_LINES --pipe --results runsheets_{#}.json cat < rs_100k.json > /dev/null
+
 wc runsheets_*.json # Check line numbers, sometimes parallel makes blank ones
 rm *.err *.seq # Get rid of extra files
 ```
